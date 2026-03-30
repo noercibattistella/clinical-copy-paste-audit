@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+dados.csv
+resultado.csv
+resultado_enriquecido.csv
+doctor_pattern_result.csv
+audit_base_final.csv
+audit_top_notes.csv
+audit_top_doctors.csv
